@@ -1,0 +1,21 @@
+/* src/components/Toast.css */
+.toast {
+  position: fixed;
+  right: 20px;
+  top: 80px;
+  min-width: 220px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  color: white;
+  box-shadow: 0 8px 28px rgba(2,6,23,0.45);
+  cursor: pointer;
+  z-index: 1200;
+  opacity: 0.98;
+  font-weight: 600;
+}
+
+.toast-info { background: rgba(37,99,235,0.95); }
+.toast-success { background: rgba(16,185,129,0.95); }
+.toast-error { background: rgba(239,68,68,0.95); }
+
+.toast-message { font-size: 14px; }
